@@ -54,7 +54,7 @@ Next Delivery! é um jogo em primeira pessoa que começa como um simulador de en
 
 ## Como foi o projeto
 
-O jogo começou numa **game jam em grupo**. A equipe era desorganizada e acabei saindo, mas gostei tanto da ideia que continuei o projeto sozinho.
+O jogo começou numa **game jam**. Mas os organizadores eram meio desorganizados e acabei saindo, mas gostei tanto da ideia que continuei o projeto mesmo assim.
 
 **O que eu mais gostei de fazer**
 
